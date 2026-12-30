@@ -20,11 +20,21 @@
         @endif-->
         
 </head>
-<body>
-    @include('partials.navbar')
+<body class="d-flex flex-column min-vh-100">
 
-    <main>
-        @yield('content')
-    </main>
+  @include('partials.navbar')
+
+  <main class="container-fluid flex-grow-1 d-flex flex-column py-3">
+    <div>
+      <h1 class="">{{ $title }}</h1>
+    </div>
+    @yield('content')
+  </main>
+
+  <footer class="mt-auto bg-dark text-light py-4" >
+    <div class="d-flex flex-column align-items-center">
+      <span>&copy; 2026</span>
+    </div>
+  </footer>
 </body>
 </html>
