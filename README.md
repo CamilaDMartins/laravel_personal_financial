@@ -1,4 +1,4 @@
-# 💰 Planejamento financeiro
+# 💰 Financial Planning System
 Sistema pessoal para armazenar dados de créditos e débitos financeiros, calcular saldos, e gerar relatórios periódicos
 
 ## 📌Sobre o sistema e regras de negócio
