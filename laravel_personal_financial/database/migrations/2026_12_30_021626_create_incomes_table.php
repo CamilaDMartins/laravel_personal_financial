@@ -24,6 +24,7 @@ return new class extends Migration
             $table->date('paid_date')->nullable();
             $table->date('due_date')->nullable();
             $table->boolean('is_paid')->default(false);
+            $table->boolean('test')->default(false);
 
             $table->text('notes')->nullable();
 

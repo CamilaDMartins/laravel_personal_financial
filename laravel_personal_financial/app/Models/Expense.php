@@ -3,7 +3,9 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Casts\Attribute;
 
 class Expense extends Model
 {
@@ -25,6 +27,7 @@ class Expense extends Model
         'notes',
         'installment_numbers',
         'installment',
+        'test',
     ];
 
     // Conversão automática de tipos ao ler/salvar no banco
@@ -35,6 +38,7 @@ class Expense extends Model
             'paid_date' => 'date',
             'due_date' => 'date',
             'is_paid' => 'boolean',
+            'test' => 'boolean',
             'installment_numbers' => 'integer',
             'installment' => 'integer',
         ];
