@@ -23,6 +23,7 @@ class IncomeFactory extends Factory
 
     public function definition(): array
     {
+        $test = fake()->boolean(20);
         $isPaid = fake()->boolean(75);
         $dueDate = fake()->dateTimeBetween('-1 month', '+1 month');
         $isInstallmented = fake()->boolean(20);
@@ -37,6 +38,7 @@ class IncomeFactory extends Factory
             'paid_date' => $isPaid ? fake()->dateTimeBetween('-1 month', 'now')->format('Y-m-d') : null,
             'due_date' => $dueDate->format('Y-m-d'),
             'is_paid' => $isPaid,
+            'test' => $test,
             'notes' => fake()->optional(0.35)->sentence(),
             'installment_numbers' => $installmentNumbers,
             'installment' => $installment,

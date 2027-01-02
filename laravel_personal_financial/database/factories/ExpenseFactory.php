@@ -23,6 +23,7 @@ class ExpenseFactory extends Factory
 
     public function definition(): array
     {
+        $test = fake()->boolean(20);
         $isPaid = fake()->boolean(70);
         $dueDate = fake()->dateTimeBetween('-1 month', '+1 month');
         $isInstallmented = fake()->boolean(30);
@@ -37,6 +38,7 @@ class ExpenseFactory extends Factory
             'paid_date' => $isPaid ? fake()->dateTimeBetween('-1 month', 'now')->format('Y-m-d') : null,
             'due_date' => $dueDate->format('Y-m-d'),
             'is_paid' => $isPaid,
+            'test' => $test,
             'notes' => fake()->optional(0.4)->sentence(),
             'installment_numbers' => $installmentNumbers,
             'installment' => $installment,
